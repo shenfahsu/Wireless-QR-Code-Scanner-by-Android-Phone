@@ -1,0 +1,17 @@
+# local settings and logs (may contain passwords, PC/user names, scanned data)
+pc/config.json
+pc/scans.log
+pc/install.log
+
+# build output and caches
+*.apk
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+__pycache__/
+
+# signing keys
+*.jks
+*.keystore
