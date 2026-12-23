@@ -1,5 +1,7 @@
 # Wireless QR Code / Barcode Scanner by Android Phone
 
+English | [繁體中文](README.zh-TW.md)
+
 Use an Android phone as a wireless 1D/2D barcode scanner for a Windows program,
 **without modifying that program**. The phone decodes the code and sends it over MQTT;
 the PC types it into the active window followed by Enter, like a USB scanner.
